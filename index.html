@@ -13,19 +13,19 @@
 :root{
   /* fondos */
   --c-bg:10 10 10;          /* #0A0A0A fondo principal */
-  --c-bg2:6 32 24;          /* resplandor inferior del fondo */
+  --c-bg2:40 16 4;          /* resplandor inferior del fondo */
   --c-panel:24 24 27;       /* #18181B tarjetas / superficies */
   --c-code:14 14 16;        /* fondo de bloques de código */
   --c-bar:24 24 27;         /* barras de ventana */
   --c-node1:28 28 32;--c-node2:20 20 23;   /* nodos sólidos */
-  --c-orb1:18 46 37;--c-orb2:14 14 16;     /* ícono LuCare */
+  --c-orb1:52 24 8;--c-orb2:14 14 16;     /* ícono LuCare */
   --c-screen:239 231 220;   /* relleno detrás de capturas */
   /* marca */
-  --c-accent:52 211 153;    /* #34D399 menta: realces principales, Lucas, links */
-  --c-accent2:16 185 129;   /* menta profundo: estados OK */
-  --c-light:236 253 245;    /* #ECFDF5 tinte menta sutil */
-  --c-warm:249 115 22;      /* #F97316 naranja: acentos secundarios, CTA, avisos */
-  --c-warm2:253 186 116;    /* naranja claro */
+  --c-accent:249 115 22;    /* #F97316 naranja: color principal (títulos, links, botones, contadores) */
+  --c-accent2:52 211 153;   /* #34D399 menta: solo detalles de éxito / checks */
+  --c-light:255 247 237;    /* #FFF7ED tinte naranja sutil */
+  --c-warm:253 186 116;      /* naranja claro: acentos secundarios */
+  --c-warm2:254 215 170;    /* durazno: detalles */
   --c-bad:248 113 113;--c-bad-ink:42 6 6;
   --c-oktext:167 243 208;
   /* texto */
@@ -34,12 +34,12 @@
   --c-ink:10 10 10;         /* texto oscuro sobre botones claros */
   --c-white:255 255 255;--c-black:0 0 0;
   /* aurora del fondo */
-  --c-au1:52 211 153;--c-au2:5 90 66;--c-au3:249 115 22;
+  --c-au1:249 115 22;--c-au2:124 45 18;--c-au3:253 186 116;
   /* semáforo de ventanas */
   --c-dot1:255 95 87;--c-dot2:254 188 46;--c-dot3:40 200 64;
   /* resaltado de código */
-  --c-codetext:228 228 231;--hl-kw:110 231 183;--hl-str:253 186 116;--hl-num:252 165 165;--hl-fn:167 243 208;--hl-com:113 113 122;
-  --hl-text:228 228 231;--hl-attr:212 212 216;--hl-type:254 215 170;--hl-punc:161 161 170;
+  --c-codetext:228 228 231;--hl-kw:251 146 60;--hl-str:254 215 170;--hl-num:252 165 165;--hl-fn:253 186 116;--hl-com:113 113 122;
+  --hl-text:228 228 231;--hl-attr:228 228 231;--hl-type:254 240 199;--hl-punc:161 161 170;
   /* apps del problema (diapo 2) */
   --app1:37 99 235;--app1b:96 165 250;--app2:234 88 12;--app2b:251 146 60;--app3:219 39 119;--app3b:244 114 182;--app4:202 138 4;--app4b:250 204 21;
   --app5:79 70 229;--app5b:129 140 248;--app6:147 51 234;--app6b:192 132 252;--app7:22 163 74;--app7b:74 222 128;--app8:13 148 136;--app8b:45 212 191;
@@ -70,7 +70,7 @@ html,body{margin:0;height:100%;background:var(--bg);overflow:hidden}
 .reveal .slides{text-align:left}
 .reveal .slides>section{width:1920px;height:1080px;padding:0;box-sizing:border-box}
 .reveal .progress{height:6px;color:var(--teal);background:rgb(var(--c-white) / .06)}
-.reveal .progress span{background:linear-gradient(90deg,var(--em),var(--teal),var(--gold));box-shadow:0 0 18px var(--teal)}
+.reveal .progress span{background:linear-gradient(90deg,var(--teal),var(--gold));box-shadow:0 0 18px var(--teal)}
 .reveal .controls{color:var(--teal);opacity:.35}
 .reveal .slide-number{background:transparent;font-family:var(--mono);font-size:18px;color:var(--mu);right:28px;bottom:22px}
 .reveal h1,.reveal h2,.reveal h3{font-family:var(--disp);margin:0;letter-spacing:-.02em;line-height:1.02;font-weight:700;text-transform:none;text-shadow:none}
@@ -79,7 +79,7 @@ html,body{margin:0;height:100%;background:var(--bg);overflow:hidden}
 .kick{font-family:var(--mono);font-size:22px;letter-spacing:.22em;text-transform:uppercase;color:var(--teal);display:flex;align-items:center;gap:14px}
 .kick::before{content:"";width:42px;height:2px;background:linear-gradient(90deg,var(--teal),transparent)}
 .h2{font-size:78px;margin-top:18px!important}
-.grad{background:linear-gradient(100deg,var(--teal) 0%,var(--mint) 30%,var(--teal) 60%,rgb(var(--c-oktext)) 80%,var(--teal) 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s linear infinite}
+.grad{background:linear-gradient(100deg,var(--teal) 0%,var(--mint) 30%,var(--teal) 60%,var(--gold2) 80%,var(--teal) 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s linear infinite}
 .gold{color:var(--gold)}.teal{color:var(--teal)}.mu{color:var(--mu)}
 @keyframes shine{to{background-position:-220% 0}}
 .glass{background:linear-gradient(155deg,rgb(var(--c-panel) / .92),rgb(var(--c-panel) / .7));border:1px solid var(--gb);border-radius:28px;backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);box-shadow:0 20px 60px rgb(var(--c-black) / .35),inset 0 1px 0 rgb(var(--c-white) / .08)}
@@ -223,7 +223,7 @@ html,body{margin:0;height:100%;background:var(--bg);overflow:hidden}
 #s7 .center .ok{margin-top:8px;white-space:nowrap;display:inline-flex;gap:10px;align-items:center;padding:10px 18px;border-radius:999px;background:rgb(var(--c-accent2) / .18);border:1px solid rgb(var(--c-accent2) / .6);color:rgb(var(--c-oktext));font-size:21px;font-weight:600;opacity:0}
 /* ---------- slide 8 ---------- */
 #s8 .center{position:absolute;left:0;right:0;top:170px;text-align:center}
-#s8 .cta{position:relative;display:inline-flex;align-items:center;gap:26px;margin-top:20px;padding:44px 84px;border-radius:999px;font-family:var(--disp);font-size:72px;font-weight:700;color:rgb(var(--c-ink));text-decoration:none;background:linear-gradient(100deg,var(--mint),var(--teal) 40%,var(--em) 70%,var(--gold));box-shadow:0 0 80px rgb(var(--c-accent) / .6),0 0 160px rgb(var(--c-accent) / .3),inset 0 2px 0 rgb(var(--c-white) / .6);isolation:isolate}
+#s8 .cta{position:relative;display:inline-flex;align-items:center;gap:26px;margin-top:20px;padding:44px 84px;border-radius:999px;font-family:var(--disp);font-size:72px;font-weight:700;color:rgb(var(--c-ink));text-decoration:none;background:linear-gradient(100deg,var(--gold2),var(--teal) 40%,var(--teal) 70%,var(--gold));box-shadow:0 0 80px rgb(var(--c-accent) / .6),0 0 160px rgb(var(--c-accent) / .3),inset 0 2px 0 rgb(var(--c-white) / .6);isolation:isolate}
 #s8 .cta .ic{width:68px;height:68px;stroke-width:2.6}
 #s8 .cta::before{content:"";position:absolute;inset:-10px;border-radius:999px;background:conic-gradient(from var(--ang),transparent 0 70%,var(--gold) 80%,rgb(var(--c-white)) 85%,var(--teal) 90%,transparent 100%);z-index:-2;animation:rot 3s linear infinite;filter:blur(2px)}
 #s8 .cta::after{content:"";position:absolute;inset:0;border-radius:999px;background:inherit;z-index:-1}
@@ -316,7 +316,7 @@ html,body{margin:0;height:100%;background:var(--bg);overflow:hidden}
 .gate{margin-top:20px;display:flex;gap:12px;align-items:center;padding:14px 18px;border-radius:16px;border:1px solid rgb(var(--c-warm) / .55);background:rgb(var(--c-warm) / .08);font-size:22px}
 .gate .ic{width:26px;height:26px;color:var(--gold)}
 .gate b{color:var(--gold)}
-.stamp{position:absolute;right:22px;top:24px;padding:8px 14px;border:3px solid rgb(var(--c-accent2));color:rgb(var(--c-oktext));font-family:var(--mono);font-weight:600;font-size:18px;border-radius:10px;transform:rotate(-10deg);opacity:0;letter-spacing:.06em;background:rgb(var(--c-bg) / .6)}
+.stamp{position:absolute;right:22px;top:24px;padding:8px 14px;border:3px solid var(--teal);color:var(--mint);font-family:var(--mono);font-weight:600;font-size:18px;border-radius:10px;transform:rotate(-10deg);opacity:0;letter-spacing:.06em;background:rgb(var(--c-bg) / .6)}
 #sConn .cnums{position:absolute;left:120px;right:120px;top:800px;display:flex;gap:46px;align-items:center}
 #sConn .cnums>div:not(.stk){display:flex;flex-direction:column}
 #sConn .cnums b{font-family:var(--disp);font-size:64px;line-height:1}
@@ -861,7 +861,7 @@ FX.thanks=(on,sl,instant)=>{ sl=sl||$("#s8"); const cl=$("#closing"), d=instant?
   gsap.to([$("#demoC"),$(".demoL",sl)],{opacity:0,scale:.92,duration:d});
   gsap.to(cl,{opacity:1,duration:d,delay:instant?0:.3});
   const slot=$(".lucas-slot",cl); slot.innerHTML=""; const l=makeLucas(); slot.appendChild(l); const t=animateLucas(l,true); active.push(t);
-  $$(".confetti",cl).forEach(c=>c.remove()); const cols=["--c-accent","--c-warm","--c-accent2","--c-light","--c-warm2"];
+  $$(".confetti",cl).forEach(c=>c.remove()); const cols=["--c-accent","--c-warm","--c-warm2","--c-light","--c-accent"];
   for(let i=0;i<40;i++){ const c=document.createElement("div"); c.className="confetti"; c.style.background=col(cols[i%5]); c.style.left="50%"; c.style.top="180px"; cl.appendChild(c);
     const ang=Math.PI+Math.random()*Math.PI, dd=220+Math.random()*420;
     active.push(gsap.fromTo(c,{x:0,y:0,opacity:0,scale:0},{x:Math.cos(ang)*dd,y:Math.sin(ang)*dd*.35+40,opacity:1,scale:Math.random()*.9+.4,duration:1.4,ease:"expo.out",delay:instant?0:1}));
