@@ -349,6 +349,19 @@ html,body{margin:0;height:100%;background:var(--bg);overflow:hidden}
 #s8 .closing .qq{font-family:var(--disp);font-size:62px;font-weight:600;color:var(--gold);margin-top:6px}
 #s8 .closing .nm{font-size:24px;color:var(--mu);margin-top:20px;font-family:var(--mono)}
 .confetti{position:absolute;width:14px;height:14px;border-radius:50%;pointer-events:none}
+
+.tarr.rev{background:repeating-linear-gradient(90deg,var(--gold) 0 14px,transparent 14px 24px);background-size:24px 4px;animation-direction:reverse}
+.tarr.rev::after{right:auto;left:-4px;border-left:0;border-right:14px solid var(--gold)}
+.tarr.rev em{bottom:auto;top:12px;color:var(--gold2)}
+#sGrok .gflow{gap:12px}
+#sGrok .gs{padding:14px 24px}
+#sGrok .gs .ic{width:44px;height:44px}
+#sGrok .gs b{font-size:27px}
+#sGrok .gs span{font-size:20px}
+#sGrok .gchat{padding:22px 26px}
+#sGrok .gm{font-size:19.5px;line-height:1.4;padding:12px 18px;margin-bottom:11px;max-width:640px}
+#sGrok .gk{font-family:var(--mono);font-size:16.5px;font-weight:600;color:var(--teal);letter-spacing:.02em}
+#sGrok .gm.u .gk{color:var(--gold2)}
 </style></head>
 <body>
 <div id="bg"><div class="au a1"></div><div class="au a2"></div><div class="au a3"></div><div class="grid"></div><canvas id="particles"></canvas><div class="vig"></div></div>
@@ -425,21 +438,22 @@ html,body{margin:0;height:100%;background:var(--bg);overflow:hidden}
   <div class="team">
    <div class="tnode me glass a" data-a="left" style="left:0;top:0;height:520px"><svg class="ic" data-i="user"></svg><b>Yo · Joshua</b><span class="role">Dueño del producto</span><span>Decido qué se construye, reviso y apruebo.</span></div>
    <div class="tnode glass a" data-a="up" style="left:450px;top:0;width:290px"><svg class="ic" data-i="message-circle"></svg><b>Grok Bot</b><span class="role">Jefe de proyecto</span><span>Asistente de IA personal: planifica, reparte, revisa y prueba.</span></div>
-   <div class="tnode glass a" data-a="up" style="left:890px;top:0"><svg class="ic" data-i="cloud"></svg><b>Agentes de Cursor</b><span class="role">En la nube</span><span>Escriben el código y abren un pull request.</span></div>
+   <div class="tnode glass a" data-a="up" style="left:890px;top:0"><svg class="ic" data-i="cloud"></svg><b>Agentes de Cursor</b><span class="role">En la nube · con Claude</span><span>Escriben el código y abren un pull request.</span></div>
    <div class="tnode glass a" data-a="up" style="left:890px;top:300px"><svg class="ic" data-i="monitor"></svg><b>Cursor en mi PC</b><span class="role">A mi lado</span><span>Editor con IA: le pido algo y edita mi código.</span></div>
    <div class="tnode tools glass a" data-a="right" style="left:1330px;top:0;height:520px;width:350px"><svg class="ic" data-i="layers"></svg><b>Herramientas conectadas</b><span class="role">Donde pasan los cambios</span>
     <div class="tl"><svg class="ic" data-i="git-pull-request"></svg><div><b>GitHub</b><span>el código y su historial</span></div></div>
     <div class="tl"><svg class="ic" data-i="rocket"></svg><div><b>Vercel</b><span>publica la app en internet</span></div></div>
     <div class="tl"><svg class="ic" data-i="database"></svg><div><b>Supabase</b><span>la base de datos</span></div></div></div>
    <div class="tarr a" data-a="fade" style="left:312px;top:110px;width:124px"><em>le escribo en español</em></div>
-   <div class="tarr a" data-a="fade" style="left:752px;top:110px;width:124px"><em>lanza y revisa</em></div>
+   <div class="tarr a" data-a="fade" style="left:752px;top:100px;width:124px"><em>conversa con Claude</em></div>
+   <div class="tarr rev a" data-a="fade" style="left:752px;top:150px;width:124px"><em>reportes</em></div>
    <div class="tarr a" data-a="fade" style="left:1202px;top:110px;width:114px"><em>abren PR</em></div>
    <div class="tarr long a" data-a="fade" style="left:312px;top:410px;width:564px"><em>programo a la par, directo en mi editor</em></div>
    <div class="tarr a" data-a="fade" style="left:1202px;top:410px;width:114px"><em>commit</em></div>
   </div>
   <div class="engine glass a" data-a="up"><svg class="ic" data-i="cpu"></svg><div><b>¿Qué es un agente?</b> Una IA que no solo contesta: <span class="teal">lee el proyecto, edita archivos, ejecuta comandos y prueba</span>. Los agentes de código funcionan con modelos de lenguaje como <b>Claude</b>.</div></div>
  </div>
- <aside class="notes">[~40 s] La idea central: no programé solo. Armé un equipo donde yo soy el dueño del producto. Le escribo a Grok Bot, un asistente de IA personal que hace de jefe de proyecto. Él lanza agentes de Cursor en la nube que programan y abren pull requests. Y cuando quiero, programo yo directo con Cursor en mi PC. Todo termina en GitHub, Vercel y Supabase. Un agente es una IA que no solo responde: también hace cosas, como editar archivos y probar.</aside>
+ <aside class="notes">[~40 s] La idea central: no programé solo. Armé un equipo donde yo soy el dueño del producto. Le escribo a Grok Bot, un asistente de IA personal que hace de jefe de proyecto. Él lanza agentes de Cursor en la nube, que funcionan con Claude, y conversa con ellos: les explica la tarea, lee sus reportes y les responde. Es una IA hablando con otra IA, y yo supervisando. Y cuando quiero, programo yo directo con Cursor en mi PC. Todo termina en GitHub, Vercel y Supabase. Un agente es una IA que no solo responde: también hace cosas, como editar archivos y probar.</aside>
 </section>
 
 
@@ -500,22 +514,23 @@ html,body{margin:0;height:100%;background:var(--bg);overflow:hidden}
   <h2 class="h2 a" data-a="up">Mi <span class="grad">jefe de proyecto</span> con IA</h2>
   <div class="gchat glass a" data-a="left">
    <div class="gh"><svg class="ic" data-i="message-circle"></svg>Chat con Grok Bot <span class="mu">· resumido</span></div>
-   <div class="gm u">Lucas tapa los botones y el gym se ve vacío. ¿Lo arreglas?</div>
-   <div class="gm b">Plan: un agente lo corrige en un PR, yo pruebo la versión de prueba con capturas y te aviso.</div>
-   <div class="gm b">Ronda 3: encontré un crash al cambiar el tamaño de la ventana. Ya pedí el arreglo.</div>
-   <div class="gm b">QA aprobado ✓ ¿Hago merge y lo publico en producción?</div>
-   <div class="gm u">Sí, dale 👍</div>
+   <div class="gm u"><span class="gk">Objetivo:</span> corregir que Lucas tape los botones y el gym vacío.<br><span class="gk">Contexto:</span> pantallas Hoy y Gimnasio en móvil.<br><span class="gk">Criterios:</span> nada tapado; gym con estado vacío claro.<br><span class="gk">Restricciones:</span> no tocar datos reales; commits en español; pedir OK antes del merge.</div>
+   <div class="gm b"><span class="gk">Plan</span><br>1. Un agente (Claude) corrige en un PR.<br>2. Pruebo la versión de prueba con capturas.<br>3. Te reporto y pido aprobación.</div>
+   <div class="gm b"><span class="gk">Ronda 3 · Hallazgo:</span> crash al cambiar el tamaño de la ventana.<br><span class="gk">Acción:</span> se lo expliqué al agente; está corrigiendo.</div>
+   <div class="gm b"><span class="gk">QA:</span> aprobado, criterios cumplidos.<br><span class="gk">Petición:</span> ¿apruebas merge y despliegue a producción?</div>
+   <div class="gm u"><span class="gk">Aprobado:</span> merge y despliegue a producción.</div>
   </div>
   <div class="gflow" id="gflow">
    <div class="gline"><div class="gdot" id="gdot"></div></div>
    <div class="gs glass a" data-a="right"><svg class="ic" data-i="list-checks"></svg><div><b>Planifica</b><span>convierte mi pedido en tareas concretas</span></div></div>
    <div class="gs glass a" data-a="right"><svg class="ic" data-i="bot"></svg><div><b>Lanza agentes de código</b><span>programadores IA trabajando en paralelo</span></div></div>
+   <div class="gs glass a" data-a="right"><svg class="ic" data-i="message-circle"></svg><div><b>Conversa con Claude</b><span>le explica la tarea, lee lo que hizo y le responde</span></div></div>
    <div class="gs glass a" data-a="right"><svg class="ic" data-i="search"></svg><div><b>Revisa el resultado</b><span>lee el pull request antes de seguir</span></div></div>
    <div class="gs glass a" data-a="right"><svg class="ic" data-i="camera"></svg><div><b>Prueba la app en un navegador</b><span>hace clic como un usuario; las capturas son sus ojos</span></div></div>
    <div class="gs glass a" data-a="right"><svg class="ic" data-i="git-merge"></svg><div><b>Decide y me pide permiso</b><span>siguiente ronda, o merge y producción con mi OK</span></div></div>
   </div>
  </div>
- <aside class="notes">[~45 s] Aquí está lo distinto: no hablo directo con el código, hablo con Grok Bot, un asistente de IA personal, por chat y en lenguaje normal. Él hace de jefe de proyecto: planifica, lanza agentes de código, revisa lo que hicieron, abre la app en un navegador y la prueba clic a clic, usando capturas de pantalla como sus ojos. Y decide el siguiente paso; pero lo importante, como merge o producción, me lo pregunta a mí.</aside>
+ <aside class="notes">[~45 s] Aquí está lo distinto: no hablo directo con el código, hablo con Grok Bot, un asistente de IA personal, por chat, en lenguaje normal pero con pedidos ordenados: objetivo, contexto, criterios y restricciones. Él hace de jefe de proyecto: planifica, lanza agentes de código basados en Claude y conversa con ellos: les explica la tarea, lee lo que hicieron y les responde. Es colaboración entre dos IAs, conmigo supervisando. Luego revisa el resultado, abre la app en un navegador y la prueba clic a clic, usando capturas de pantalla como sus ojos. Y decide el siguiente paso; pero lo importante, como merge o producción, me lo pregunta a mí.</aside>
 </section>
 
 
